@@ -23,7 +23,7 @@
     "@safe-global/protocol-kit": "6.1.2",
     "@safe-global/safe-deployments": "1.37.56",
     "@safe-global/types-kit": "3.1.0",
-    "@typescript-eslint/eslint-plugin": "^8.29.0",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
     "chalk": "4.1.2",
     "dotenv": "^16.5.0",
     "eslint": "^9.23.0",
@@ -36,6 +36,6 @@
     "prettier": "^3.5.3",
     "ts-node": "10.9.2",
     "typescript": "5.9.3",
-    "typescript-eslint": "^8.29.0"
+    "typescript-eslint": "^8.75.0"
   }
 }
